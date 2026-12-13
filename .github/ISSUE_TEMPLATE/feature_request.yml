@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest a focused improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User problem
+      description: What are you trying to do, and where does the current workflow fall short?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe a small, concrete solution.
+    validations:
+      required: true
